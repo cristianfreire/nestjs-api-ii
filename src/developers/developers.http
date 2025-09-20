@@ -1,0 +1,29 @@
+### list developers
+GET http://localhost:3000/developers
+
+### get developer
+GET http://localhost:3000/developers/dev_EIN3ScY1o-oNRqraUqqTX
+
+### create developer
+POST http://localhost:3000/developers
+Content-Type: application/json
+
+{
+    "name": "John Doe",
+    "email": "john.doe@acme.com",
+    "dateOfBirth": "1990-01-01"
+}
+
+### update developer
+PATCH http://localhost:3000/developers/dev_F0bX_kfkRC7_c5Ir3KQ6a
+Content-Type: application/json
+
+{
+    "email": "john1.doe@acme.com"
+}
+
+
+
+### delete developer
+DELETE http://localhost:3000/developers/dev_oc3JD969-4oMcOncK7l1b
+
